@@ -2,7 +2,7 @@
 Agentic AI powered OS using Termux Bootstrap.
 
 Download the app on the release page. On the right side if you're on desktop.
-https://github.com/sprites202/aurrium-os/releases/tag/aurrium-os-apk
+https://github.com/sprites202/aurrium-os/releases/tag/aurrium-os-v1.1.4-apk
 
 The source code is also on releases due to its sheer size.
 https://github.com/sprites202/aurrium-os/releases/tag/aurrium-os-source
